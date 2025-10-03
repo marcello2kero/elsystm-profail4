@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>بطاقة طالب - نموذج</title>
+
+  <
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#e9e9ea;
+      --card-bg:#5e95e6; 
+      --card-top:#4b85e0; 
+      --accent:#284c9d;
+      --white:#fff;
+      --muted:#bfc6d9;
+      --circle-gray:#e6e6e6;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Cairo', sans-serif;
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      color:#17334a;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .phone-frame{
+      width:360px; 
+      max-width:95%;
+      background:#f7f7f8;
+      border-radius:18px;
+      box-shadow:0 8px 28px rgba(0,0,0,0.08);
+      overflow:hidden;
+      border:6px solid #f0f0f0;
+    }
+
+    .topbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px;
+      gap:10px;
+    }
+    .left-circles{
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+    .dot{
+      width:44px;
+      height:44px;
+      border-radius:50%;
+      background:var(--circle-gray);
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+    }
+    .dot.red{
+      background:#fddede;
+      color:#c1272d;
+    }
+    .dot.red span{
+      background:#d83b3b;
+      color:#fff;
+      font-weight:700;
+      font-size:12px;
+      padding:4px 6px;
+      border-radius:16px;
+      position:absolute;
+      top:-6px;
+      right:-6px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.12);
+    }
+
+    .logo{
+      width:56px;
+      height:56px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin-left:6px;
+    }
+    .logo img{max-width:100%; max-height:100%;}
+
+    .card{
+      background:linear-gradient(180deg,var(--card-top) 0%, var(--card-bg) 100%);
+      margin:0 14px 22px 14px;
+      border-radius:16px;
+      overflow:hidden;
+      color:var(--white);
+    }
+
+    .card .header{
+      background:transparent;
+      padding:18px 18px 12px 18px;
+      font-size:16px;
+      text-align:center;
+      font-weight:600;
+      opacity:0.95;
+    }
+
+    .card .body{
+      padding:18px 18px 28px 18px;
+      text-align:center;
+      position:relative;
+      min-height:320px;
+    }
+
+    .student-name{
+      font-size:26px;
+      font-weight:700;
+      margin-top:4px;
+      line-height:1.05;
+    }
+    .student-sub{
+      margin-top:6px;
+      font-size:14px;
+      opacity:0.95;
+    }
+
+    .profile{
+      position:absolute;
+      top:18px;
+      left:18px; 
+      width:90px;
+      height:110px;
+      background:#fff;
+      border-radius:6px;
+      padding:4px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    }
+    .profile img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:4px;
+    }
+    .profile-year{
+      position:absolute;
+      top:126px;
+      left:18px;
+      font-weight:700;
+      color:#fff;
+      font-size:13px;
+      text-shadow:0 1px 2px rgba(0,0,0,0.25);
+    }
+
+    .big-info{
+      margin-top:76px;
+      font-weight:700;
+      font-size:26px;
+      letter-spacing:1px;
+      color:var(--white);
+    }
+    .big-info .id{
+      font-size:24px;
+      word-break:break-all;
+      margin-bottom:10px;
+      opacity:0.98;
+    }
+    .big-info .date{
+      font-size:22px;
+      opacity:0.95;
+      margin-top:6px;
+    }
+    .big-info .time{
+      font-size:22px;
+      margin-top:6px;
+    }
+
+   
+    .card .divider{
+      height:18px;
+      background:rgba(0,0,0,0.06);
+    }
+
+    .footer{
+      background:#fff;
+      padding:18px;
+      border-radius:0 0 12px 12px;
+      text-align:center;
+    }
+
+    @media (max-width:420px){
+      .phone-frame{width:320px}
+      .profile{width:78px;height:92px}
+      .student-name{font-size:22px}
+      .big-info{font-size:22px}
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="phone-frame">
+    <div class="topbar">
+      <div class="left-circles" aria-hidden="true">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot red"><span>9+</span></div>
+      </div>
+
+      <div class="logo" aria-hidden="true">
+        <img src="./icon.png" alt="logo">
+      </div>
+    </div>
+
+    <div class="card" role="region" aria-label="بطاقة الطالب">
+      <div class="header">اداره ونظم المعلومات بالمصرية للعلوم ...</div>
+
+      <div class="body">
+        <div class="profile">
+          <img src="./WhatsApp Image 2025-07-27 at 15.12.43_6be83516.jpg" alt="صورة الطالب">
+        </div>
+        <div class="profile-year">2025-2026</div>
+
+        <div class="student-name">كيرلس نادى راجي ثابت</div>
+        <div class="student-sub">23-0251915698 — نظم معلومات, فرقة ثالثة</div>
+
+        <div class="big-info">
+          <div class="id">ID: 30505162492519</div>
+          <div id="current-date" class="date"></div>
+          <div id="current-time" class="time"></div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="footer">
+       
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      const dateEl = document.getElementById("current-date");
+      const timeEl = document.getElementById("current-time");
+
+      
+      const year = now.getFullYear();
+      const month = String(now.getMonth() + 1).padStart(2, '0');
+      const day = String(now.getDate()).padStart(2, '0');
+      dateEl.textContent = `${year}-${month}-${day}`;
+
+    
+      const hours = String(now.getHours()).padStart(2, '0');
+      const minutes = String(now.getMinutes()).padStart(2, '0');
+      const seconds = String(now.getSeconds()).padStart(2, '0');
+      timeEl.textContent = `${hours}:${minutes}:${seconds}`;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+
+</body>
+</html>
